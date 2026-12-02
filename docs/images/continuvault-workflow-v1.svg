@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="720" viewBox="0 0 1440 720" role="img" aria-labelledby="title desc">
+<title id="title">ContinuVault operational memory workflow</title>
+<desc id="desc">A human-controlled workflow for recording context, retrieving and checking it, reviewing knowledge, and managing backup and recovery.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091322"/><stop offset="1" stop-color="#16213b"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" fill="none" stroke="#718096" stroke-opacity=".12"/></pattern>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#70f0d0"/></marker>
+</defs>
+<rect width="1440" height="720" rx="28" fill="url(#bg)"/><rect width="1440" height="720" rx="28" fill="url(#grid)"/>
+<text x="72" y="78" fill="#f2f7fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="700">A record moves through review, not into automatic policy</text>
+<text x="74" y="112" fill="#aebed0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16">User-initiated actions; retrieved content remains data for a person or agent to assess.</text>
+<g fill="none" stroke="#70f0d0" stroke-width="4" marker-end="url(#arrow)"><path d="M336 290H420"/><path d="M668 290H752"/><path d="M1000 290H1084"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <g><rect x="72" y="180" width="264" height="220" rx="18" fill="#102338" stroke="#70f0d0" stroke-width="2"/><circle cx="110" cy="222" r="18" fill="#70f0d0"/><text x="105" y="229" fill="#091322" font-size="18" font-weight="700">1</text><text x="98" y="270" fill="#f5f8fb" font-size="22" font-weight="700">Record context</text><text x="98" y="308" fill="#c5d1df" font-size="15">Project, task, decision,</text><text x="98" y="333" fill="#c5d1df" font-size="15">work event or attempted fix</text><text x="98" y="375" fill="#8fe8d5" font-size="13">Explicit CLI · API · MCP call</text></g>
+ <g><rect x="420" y="180" width="248" height="220" rx="18" fill="#122940" stroke="#8e8bff" stroke-width="2"/><circle cx="458" cy="222" r="18" fill="#8e8bff"/><text x="453" y="229" fill="#091322" font-size="18" font-weight="700">2</text><text x="446" y="270" fill="#f5f8fb" font-size="22" font-weight="700">Retrieve &amp; inspect</text><text x="446" y="308" fill="#c5d1df" font-size="15">Search content; check</text><text x="446" y="333" fill="#c5d1df" font-size="15">source, trust and status</text><text x="446" y="375" fill="#c9c4ff" font-size="13">Relevance remains a judgment</text></g>
+ <g><rect x="752" y="180" width="248" height="220" rx="18" fill="#18273a" stroke="#f5bf68" stroke-width="2"/><circle cx="790" cy="222" r="18" fill="#f5bf68"/><text x="785" y="229" fill="#091322" font-size="18" font-weight="700">3</text><text x="778" y="270" fill="#f5f8fb" font-size="22" font-weight="700">Correct or review</text><text x="778" y="308" fill="#c5d1df" font-size="15">Supersede old records;</text><text x="778" y="333" fill="#c5d1df" font-size="15">review knowledge explicitly</text><text x="778" y="375" fill="#f5d99c" font-size="13">A changed file needs re-review</text></g>
+ <g><rect x="1084" y="180" width="284" height="220" rx="18" fill="#172a35" stroke="#70f0d0" stroke-width="2"/><circle cx="1122" cy="222" r="18" fill="#70f0d0"/><text x="1117" y="229" fill="#091322" font-size="18" font-weight="700">4</text><text x="1110" y="270" fill="#f5f8fb" font-size="22" font-weight="700">Back up &amp; recover</text><text x="1110" y="308" fill="#c5d1df" font-size="15">Validate, export, restore</text><text x="1110" y="333" fill="#c5d1df" font-size="15">or delete through CLI</text><text x="1110" y="375" fill="#8fe8d5" font-size="13">Admin-initiated; no scheduler</text></g>
+</g>
+<path d="M112 496H1328" stroke="#394962" stroke-width="2" stroke-dasharray="5 9"/>
+<rect x="72" y="540" width="1296" height="104" rx="16" fill="#111b2a" stroke="#fb7185" stroke-opacity=".8"/>
+<text x="100" y="582" fill="#fb7185" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.6">HUMAN CONTROL</text>
+<text x="100" y="614" fill="#d3dce7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Stored content does not approve changes, execute remediation or prove that a procedure is current.</text>
+</svg>

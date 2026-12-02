@@ -9,11 +9,12 @@
 <p align="center"><strong>Persistent Memory. Continuous Intelligence.</strong><br>
 <em>The Self-Hosted Second Brain for AI Agents.</em></p>
 
-<p align="center"><img src="assets/repository-banner.svg" alt="ContinuVault project banner" width="100%"></p>
+<p align="center"><img src="docs/images/continuvault-banner-v1.svg" alt="ContinuVault public alpha project cover" width="100%"></p>
+<p align="center"><a href="docs/images/continuvault-banner-v1.JPG">Download the 1920 × 1080 JPEG article cover</a></p>
 
 ContinuVault is a self-hosted, privacy-first Second Brain for AI agents. It provides persistent operational memory, cross-session project continuity, structured knowledge management, correction history, non-destructive maintenance, and verified local backup and recovery through an optional Hermes provider, local MCP server, Python API, and CLI.
 
-**Status: pre-release alpha.** ContinuVault is licensed under MIT; see [`LICENSE`](LICENSE). No tagged release or package-registry publication has been made. Repository visibility is controlled separately from this project license. The verified scope and remaining gaps are listed below.
+**Status: public pre-release alpha.** The initial alpha [`v0.1.0a1`](https://github.com/shahidalparvezmalik/continuvault/releases/tag/v0.1.0a1) is available on GitHub. ContinuVault's project source, documentation, and included artwork are licensed under MIT; see [`LICENSE`](LICENSE). No stable version or package-registry release has been published. The verified scope and remaining gaps are listed below.
 
 ## Why it exists
 
@@ -23,7 +24,7 @@ An agent should be able to resume work from recorded context instead of asking t
 
 ![ContinuVault architecture](docs/architecture.svg)
 
-The local SQLite/FTS5 core handles structured memory and operational history. Reviewed Markdown knowledge is stored separately. The CLI and Python API work without an agent framework; optional Hermes and MCP adapters connect agents without requiring cloud services. The MCP interface uses manual tool calls; only a platform-specific provider lifecycle can capture turns automatically. See the [architecture guide](docs/architecture.md) and [synthetic workflow](examples/synthetic-workflow.md).
+The local SQLite/FTS5 core handles structured memory and operational history. Reviewed Markdown knowledge is stored separately. The CLI and Python API work without an agent framework; optional Hermes and MCP adapters connect agents without requiring cloud services. The MCP interface uses manual tool calls; only a platform-specific provider lifecycle can capture turns automatically. See the [architecture guide](docs/architecture.md) and [synthetic workflow](examples/synthetic-workflow.md). The article's [architecture](docs/images/continuvault-architecture-v1.png) and [workflow](docs/images/continuvault-workflow-v1.png) visuals are also included with their SVG sources.
 
 ## Current capabilities
 
@@ -40,7 +41,7 @@ The local SQLite/FTS5 core handles structured memory and operational history. Re
 
 ## Quick start (source checkout)
 
-Requirements: project metadata declares Python 3.11 or later. GitHub Actions is configured for Python 3.11 and 3.14 on Ubuntu; the CI badge above shows the current branch status. Other Python versions and platforms remain unverified.
+Requirements: project metadata declares Python 3.11 or later. The GitHub Actions matrix has passed on Python 3.11 and 3.14 on Ubuntu; the CI badge above shows the current branch status. Other Python versions and platforms remain unverified.
 
 ```bash
 python -m venv .venv
@@ -110,7 +111,7 @@ The `reset` command requires `--confirm "RESET ALL MEMORY"`; it clears live data
 
 ## Licensing and project name
 
-ContinuVault's project source, documentation, and included artwork are licensed under MIT; see [`LICENSE`](LICENSE). The owner confirmed authorization for the included materials, with no employer, client, or legacy proprietary material. No tagged release or package-registry publication has been made; repository visibility is controlled separately. Third-party dependencies remain under their own licenses; see [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md). The project name and visual identity are not granted as trademarks by the software license; see [`TRADEMARK_POLICY.md`](TRADEMARK_POLICY.md).
+ContinuVault's project source, documentation, and included artwork are licensed under MIT; see [`LICENSE`](LICENSE). The initial alpha [`v0.1.0a1`](https://github.com/shahidalparvezmalik/continuvault/releases/tag/v0.1.0a1) provides GitHub source archives; no package-registry distribution has been made. Third-party dependencies remain under their own licenses; see [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md). The project name and visual identity are not granted as trademarks by the software license; see [`TRADEMARK_POLICY.md`](TRADEMARK_POLICY.md).
 
 `ContinuVault` and its visual identity are project identifiers; this document does not claim trademark registration or legal exclusivity. Name availability is a preliminary search result, not legal clearance. See the draft [trademark policy](TRADEMARK_POLICY.md) and record any unresolved conflict before public use.
 
@@ -123,11 +124,11 @@ ContinuVault's project source, documentation, and included artwork are licensed 
 - OpenClaw MCP stdio configuration is documented but has not been tested against an OpenClaw runtime; Windows, macOS, Docker, and public package installation are not verified.
 - Scheduling is delegated to the user's system scheduler; the core does not run a background scheduler.
 - Secret-pattern detection is heuristic, may miss credentials, and may produce false positives.
-- MIT license selected by the owner; no stable release, package-registry publication, or security certification has been made.
+- The MIT-licensed initial alpha is a pre-release; no stable version, package-registry release, security certification, or full transitive-license audit is claimed.
 
 ## Roadmap
 
-- Create the initial GitHub alpha release after a successful current-head CI run, licensing review, and release-specific security/artifact checks; package-registry publication remains out of scope.
+- The initial alpha `v0.1.0a1` was released after CI, license-file, and artifact/security checks; broader platform and integration verification remains before any stable-release decision. Package-registry publication remains out of scope.
 - Expand clean-install, Python/OS, and integration verification into an explicit support matrix.
 - Test the documented OpenClaw MCP configuration in a real isolated runtime; consider a native OpenClaw integration only if its supported lifecycle justifies it.
 - Evaluate opt-in maintenance scheduling and future retrieval improvements without making cloud services or embeddings mandatory.

@@ -30,7 +30,7 @@ The CLI creates manual backups. Scheduling and retention are controlled by the u
 
 ## Can I publish or redistribute this alpha?
 
-ContinuVault's project source, documentation, and included artwork are licensed under MIT; see [`LICENSE`](../LICENSE). Repository visibility is controlled separately; no tagged release or package-registry publication has been made. No third-party dependencies are vendored; each remains under its own license.
+ContinuVault's project source, documentation, and included artwork are licensed under MIT; see [`LICENSE`](../LICENSE). The public GitHub pre-release `v0.1.0a1` provides source archives; no package-registry release has been made. No third-party dependencies are vendored; each remains under its own license.
 
 ## Which platforms are verified?
 

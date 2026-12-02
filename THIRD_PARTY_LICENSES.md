@@ -22,4 +22,4 @@ The build backend and development tools are also installed separately and are no
 
 An upload using this allowlist contains ContinuVault files only; it does not include the virtual environment, generated wheel, build outputs, package caches, or a dependency bundle. Each dependency's own license and notices govern that separately installed package. Any future release artifact that vendors, bundles, or redistributes dependencies must generate and review an SBOM for that exact artifact and include all required upstream notices.
 
-**Status:** direct dependency declarations and the non-vendored source boundary have been reviewed for the candidate source upload. This is not a complete transitive-license audit or a public-release clearance.
+**Status:** direct dependency declarations and the non-vendored source boundary were reviewed for the public source and source-only GitHub alpha. This is not a complete transitive-license audit or legal clearance; no package artifact bundling dependencies was released.

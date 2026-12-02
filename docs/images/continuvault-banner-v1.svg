@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+<title id="title">ContinuVault · Project 13</title>
+<desc id="desc">A local-first memory core for AI agent workflows, shown with a vault motif, structured SQLite and FTS5 records, reviewed Markdown knowledge, explicit capture and human control.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1920" y2="1080" gradientUnits="userSpaceOnUse"><stop stop-color="#08121f"/><stop offset=".58" stop-color="#111d34"/><stop offset="1" stop-color="#172546"/></linearGradient>
+  <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(500 0 0 460 1450 390)" gradientUnits="userSpaceOnUse"><stop stop-color="#2dd4bf" stop-opacity=".24"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0v64" fill="none" stroke="#718096" stroke-opacity=".10"/></pattern>
+  <linearGradient id="ring" x1="1280" y1="140" x2="1650" y2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#70f0d0"/><stop offset="1" stop-color="#9b8cff"/></linearGradient>
+</defs>
+<rect width="1920" height="1080" rx="30" fill="url(#bg)"/><rect width="1920" height="1080" rx="30" fill="url(#grid)"/><circle cx="1450" cy="390" r="460" fill="url(#halo)"/>
+<rect x="104" y="92" width="182" height="12" rx="6" fill="#70f0d0"/>
+<text x="104" y="166" fill="#b3c6d6" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="1.2">GITHUB PROJECT 13  /  LOCAL-FIRST AI MEMORY</text>
+<text x="96" y="324" fill="#f4f8fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="98" font-weight="750" letter-spacing="-3">ContinuVault</text>
+<text x="106" y="424" fill="#70f0d0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="43" font-weight="700">Persistent Memory.</text>
+<text x="106" y="482" fill="#afa4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="43" font-weight="700">Continuous Intelligence.</text>
+<text x="106" y="574" fill="#d3deeb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29">A structured place for operational context</text>
+<text x="106" y="616" fill="#d3deeb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29">to carry forward across AI agent sessions.</text>
+<circle cx="1455" cy="375" r="244" fill="none" stroke="#2d5468" stroke-opacity=".55" stroke-width="20"/>
+<circle cx="1455" cy="375" r="215" fill="none" stroke="url(#ring)" stroke-width="14"/>
+<circle cx="1455" cy="375" r="174" fill="none" stroke="#8e8bff" stroke-opacity=".56" stroke-width="5"/>
+<path d="M1306 220a215 215 0 0 1 264-8" fill="none" stroke="#9b8cff" stroke-width="18" stroke-linecap="round"/>
+<rect x="1323" y="270" width="264" height="210" rx="24" fill="#0d1d31" stroke="#698ba5" stroke-width="4"/>
+<circle cx="1455" cy="375" r="57" fill="#091322" stroke="#70f0d0" stroke-width="8"/><circle cx="1455" cy="375" r="14" fill="#70f0d0"/>
+<path d="M1455 304v-30m0 202v-30m71-71h30m-202 0h30" stroke="#dce7f0" stroke-width="7" stroke-linecap="round"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <g><rect x="1186" y="670" width="436" height="88" rx="18" fill="#0a1728" stroke="#70f0d0" stroke-opacity=".9" stroke-width="2"/><circle cx="1226" cy="714" r="8" fill="#70f0d0"/><text x="1250" y="709" fill="#f2f7fb" font-size="22" font-weight="700">Agent access</text><text x="1210" y="741" fill="#c1d0de" font-size="16">CLI · Python API · optional Hermes / MCP</text></g>
+ <g><rect x="1186" y="784" width="436" height="88" rx="18" fill="#0a1728" stroke="#9b8cff" stroke-opacity=".9" stroke-width="2"/><circle cx="1226" cy="828" r="8" fill="#9b8cff"/><text x="1250" y="823" fill="#f2f7fb" font-size="22" font-weight="700">Structured memory</text><text x="1210" y="855" fill="#c1d0de" font-size="16">SQLite records · FTS5 keyword search</text></g>
+ <g><rect x="1186" y="898" width="436" height="88" rx="18" fill="#0a1728" stroke="#f5bf68" stroke-opacity=".9" stroke-width="2"/><circle cx="1226" cy="942" r="8" fill="#f5bf68"/><text x="1250" y="937" fill="#f2f7fb" font-size="22" font-weight="700">Reviewed knowledge</text><text x="1210" y="969" fill="#c1d0de" font-size="16">Separate Markdown · explicit human review</text></g>
+</g>
+<g stroke="#70f0d0" stroke-width="4" fill="#70f0d0"><path d="M1158 714h22"/><path d="M1170 707l10 7-10 7z"/><path d="M1158 828h22"/><path d="M1170 821l10 7-10 7z"/><path d="M1158 942h22"/><path d="M1170 935l10 7-10 7z"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#dbe8f1"><rect x="106" y="886" width="286" height="60" rx="30" fill="#12293b" stroke="#48697f"/><circle cx="130" cy="916" r="6" fill="#70f0d0"/><text x="150" y="922">CAPTURE IS EXPLICIT</text><rect x="422" y="886" width="320" height="60" rx="30" fill="#12293b" stroke="#48697f"/><circle cx="446" cy="916" r="6" fill="#70f0d0"/><text x="466" y="922">PROVENANCE IS VISIBLE</text><rect x="774" y="886" width="286" height="60" rx="30" fill="#12293b" stroke="#48697f"/><circle cx="798" cy="916" r="6" fill="#70f0d0"/><text x="818" y="922">PEOPLE KEEP CONTROL</text></g>
+<path d="M106 1005h1704" stroke="#8199b0" stroke-opacity=".45"/><text x="106" y="1048" fill="#adbecf" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing=".8">PUBLIC ALPHA · v0.1.0a1  ·  NOT A PRODUCTION DEPLOYMENT</text>
+</svg>

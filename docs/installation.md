@@ -2,11 +2,11 @@
 
 ## Scope
 
-The project is currently an unreleased source checkout, not a published package. No PyPI or other external package registry release has been made. Windows, macOS, and Docker installation have not been verified.
+The project is available as the GitHub pre-release alpha [`v0.1.0a1`](https://github.com/shahidalparvezmalik/continuvault/releases/tag/v0.1.0a1), which provides source archives. No wheel or PyPI/other package-registry release has been made. Windows, macOS, and Docker installation have not been verified.
 
 ## Standalone source install
 
-Use Python 3.11 or later as declared in metadata. GitHub Actions is configured for the Ubuntu matrix on Python 3.11 and 3.14, including tests, dependency audit, and a fresh wheel/CLI smoke test; the README CI badge shows current branch status. Other versions and platforms remain unverified.
+Use Python 3.11 or later as declared in metadata. GitHub Actions run `46869611201` passed the Ubuntu matrix on Python 3.11 and 3.14, including tests, dependency audit, source/wheel secret scans, and a fresh wheel/CLI smoke test. The README CI badge shows current branch status. Other versions and platforms remain unverified.
 
 ```bash
 python -m venv .venv

@@ -1,6 +1,6 @@
 # Security policy (pre-release alpha)
 
-ContinuVault is an unreleased alpha and has not received an independent security audit. Do not use it as a security boundary or with sensitive production data without your own review.
+ContinuVault is a public pre-release alpha (`v0.1.0a1`) and has not received an independent security audit. Do not use it as a security boundary or with sensitive production data without your own review.
 
 ## Reporting a vulnerability
 
