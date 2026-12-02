@@ -1,5 +1,7 @@
 # ContinuVault: Persistent Memory, Continuous Intelligence
 
+[![CI](https://github.com/shahidalparvezmalik/continuvault/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shahidalparvezmalik/continuvault/actions/workflows/ci.yml)
+
 <p align="center">
   <img src="assets/logo.svg" alt="ContinuVault logo" width="116">
 </p>
@@ -38,7 +40,7 @@ The local SQLite/FTS5 core handles structured memory and operational history. Re
 
 ## Quick start (source checkout)
 
-Requirements: project metadata declares Python 3.11 or later; the current development environment has been exercised on Python 3.14. CI includes 3.11 and 3.14 but has not run on GitHub; other Python versions and platforms remain unverified.
+Requirements: project metadata declares Python 3.11 or later. GitHub Actions is configured for Python 3.11 and 3.14 on Ubuntu; the CI badge above shows the current branch status. Other Python versions and platforms remain unverified.
 
 ```bash
 python -m venv .venv
@@ -125,7 +127,7 @@ ContinuVault's project source, documentation, and included artwork are licensed 
 
 ## Roadmap
 
-- Complete exact-tree secret/path checks and remote verification; any tagged or package-registry release remains a separate decision with release-specific security review.
+- Create the initial GitHub alpha release after a successful current-head CI run, licensing review, and release-specific security/artifact checks; package-registry publication remains out of scope.
 - Expand clean-install, Python/OS, and integration verification into an explicit support matrix.
 - Test the documented OpenClaw MCP configuration in a real isolated runtime; consider a native OpenClaw integration only if its supported lifecycle justifies it.
 - Evaluate opt-in maintenance scheduling and future retrieval improvements without making cloud services or embeddings mandatory.

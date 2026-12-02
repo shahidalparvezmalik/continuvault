@@ -6,7 +6,7 @@ The project is currently an unreleased source checkout, not a published package.
 
 ## Standalone source install
 
-Use Python 3.11 or later as declared in metadata; only the current development runtime, Python 3.14 on Linux, has been exercised locally. The CI matrix includes 3.11 and 3.14 but has not run on GitHub; other versions and platforms remain unverified.
+Use Python 3.11 or later as declared in metadata. GitHub Actions is configured for the Ubuntu matrix on Python 3.11 and 3.14, including tests, dependency audit, and a fresh wheel/CLI smoke test; the README CI badge shows current branch status. Other versions and platforms remain unverified.
 
 ```bash
 python -m venv .venv

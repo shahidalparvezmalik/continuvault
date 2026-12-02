@@ -4,8 +4,8 @@ This matrix separates declared package compatibility from environments actually 
 
 | Component / environment | Declared or observed scope | Verification status |
 |---|---|---|
-| Python | Package metadata requires Python `>=3.11` | Development/test environment used Python 3.14; other versions are not independently verified in this matrix. |
-| Linux | Current development host | Core and CLI tests have been run in the development environment; a clean release installation needs a fresh-environment check. |
+| Python | Package metadata requires Python `>=3.11`; GitHub Actions matrix targets Python 3.11 and 3.14 | Workflow is configured to run formatting, lint, tests, dependency audit, secret scanning, wheel build, and fresh wheel/CLI smoke on both versions; the CI badge shows current status. Other versions remain unverified. |
+| Linux | Development host and GitHub Actions `ubuntu-latest` runner | Local development uses Python 3.14; CI targets both matrix versions and a fresh wheel/CLI smoke test on Ubuntu. |
 | Hermes Agent | One installed Hermes development environment | Provider lifecycle and user-directory discovery/schema smoke test passed with synthetic data; exact Hermes version is not stated here. No support range is claimed. |
 | OpenClaw | Current official docs describe third-party MCP stdio integration | Configuration example documented; no OpenClaw runtime test or version verification. Manual MCP calls only; no automatic capture. |
 | Other MCP hosts | Standard stdio MCP server | Python MCP client subprocess exercised; every host's config, permissions, and sandbox remain unverified. |
