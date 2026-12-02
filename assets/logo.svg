@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">ContinuVault logo mark</title>
+  <desc id="desc">A secure vault ring joined by a continuous path, in teal and violet.</desc>
+  <defs>
+    <linearGradient id="ring" x1="80" y1="74" x2="430" y2="438" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#70f0d0"/>
+      <stop offset="1" stop-color="#8e8bff"/>
+    </linearGradient>
+    <linearGradient id="core" x1="178" y1="163" x2="340" y2="346" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#15344b"/>
+      <stop offset="1" stop-color="#10192d"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#091322"/>
+  <path d="M256 52 426 150v196L256 444 86 346V150z" fill="#0d1d31" stroke="#263b55" stroke-width="3"/>
+  <circle cx="256" cy="248" r="145" fill="none" stroke="#18364b" stroke-width="32"/>
+  <path d="M337 126a145 145 0 1 1-161-8" fill="none" stroke="url(#ring)" stroke-width="30" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M176 153a118 118 0 1 1-42 140" fill="none" stroke="#70f0d0" stroke-opacity=".42" stroke-width="7" stroke-linecap="round"/>
+  <path d="M207 173h98l35 36v80l-36 36h-97l-35-36v-80z" fill="url(#core)" stroke="#51748f" stroke-width="4"/>
+  <circle cx="256" cy="249" r="42" fill="#0b1325" stroke="#70f0d0" stroke-width="7"/>
+  <circle cx="256" cy="249" r="12" fill="#70f0d0"/>
+  <path d="M256 207v-27m0 138v-27m42-42h27m-138 0h27" stroke="#b8c6d9" stroke-width="7" stroke-linecap="round"/>
+  <path d="M350 120l15 8-8 15" fill="none" stroke="#8e8bff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

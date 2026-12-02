@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "continuvault": {
+      "command": "/path/to/venv/bin/continuvault",
+      "args": [
+        "--database",
+        "/replace/with/private/continuvault.sqlite3",
+        "mcp",
+        "serve"
+      ],
+      "env": {}
+    }
+  }
+}

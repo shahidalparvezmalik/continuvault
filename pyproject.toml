@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "continuvault"
+version = "0.1.0a1"
+description = "A local-first persistent memory core for AI agents"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp==2.3.0"]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.6",
+  "mcp==2.3.0",
+  "pip-audit==2.10.1",
+  "detect-secrets==1.5.0",
+]
+
+[project.scripts]
+continuvault = "continuvault.cli:main"
+continuvault-mcp = "continuvault.mcp_server:main"
+
+[project.entry-points."hermes_agent.memory_providers"]
+continuvault = "continuvault.hermes_provider:register"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

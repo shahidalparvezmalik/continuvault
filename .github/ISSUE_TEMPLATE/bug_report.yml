@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a reproducible defect in the private alpha using synthetic data.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include credentials, private memories, production data, or confidential infrastructure details. Use synthetic data only. For security issues, follow SECURITY.md instead of this form.
+  - type: input
+    id: version
+    attributes:
+      label: ContinuVault version or commit
+      placeholder: 0.1.0a1 or commit hash
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and relevant integration version; omit private paths and hostnames.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include a minimal synthetic example and exact commands.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized output
+      description: Remove all tokens, personal data, private paths, and database contents.
