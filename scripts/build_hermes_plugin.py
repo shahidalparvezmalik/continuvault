@@ -78,9 +78,10 @@ to this installation before removing its code.
 
 This source-tree build is intended for an isolated test profile. It has not been installed into a
 production Hermes home, and this project does not automate production activation.
-The standalone MCP server is a separate integration and does not capture conversations automatically.
+The standalone MCP server provides manual tools and does not capture conversations automatically.
 
-The ContinuVault project is licensed under the MIT License. This generated directory is intended for local testing. If redistributed, include the project license and any required notices.
+ContinuVault is MIT-licensed. This generated directory is for local testing.
+Redistributions must include the project license and required notices.
 """
 
 
